@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi there 👋, I'm Arihant
 
-<!--
-**ArihantSK1/ArihantSK1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full Stack Developer passionate about building scalable web applications and solving real-world problems through technology.
 
-Here are some ideas to get you started:
+🎓 Computer Science graduate with a strong foundation in Data Structures, Algorithms, OOP, DBMS, and Software Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Currently focused on Java Full Stack Development, AI-powered applications, and backend engineering.
+
+## 🛠️ Tech Stack
+
+### Languages
+- Java
+- JavaScript
+- SQL
+- HTML5
+- CSS3
+
+### Frontend
+- React.js
+- Tailwind CSS
+- Bootstrap
+
+### Backend
+- Spring Boot
+- Node.js
+- Express.js
+
+### Databases
+- MySQL
+- MongoDB
+
+### Tools & Technologies
+- Git & GitHub
+- Postman
+- Docker
+- REST APIs
+- Linux
+
+## 🌱 Currently Learning
+- Microservices
+- Docker & Kubernetes
+- AI/LLM Applications
+- System Design
+
+## 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/arihant-sukesh-1a2951323/
+- Email: arihantsukesh88@gmail.com
+
+⚡ Building projects, solving DSA problems, and continuously learning new technologies.
